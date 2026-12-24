@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — replayable duels for autonomous bots</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">⬢</span> BOT<span class="accent">ARENA</span>
+    <small>sealed-bid delivery duels · deterministic replays</small></div>
+  <div class="seedbox" title="Seed and duel-log hash: same seed + same bots = same log, always">
+    <div><label>SEED</label><strong id="head-seed">—</strong></div>
+    <div><label>LOG HASH</label><strong id="head-hash" class="mono">—</strong></div>
+  </div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-screen="arena" class="active">⚔ Arena</button>
+  <button data-screen="replay">⏪ Replay</button>
+  <button data-screen="leaderboard">🏆 Leaderboard</button>
+  <button data-screen="compare">⇄ Version compare</button>
+  <button data-screen="developer">&lt;/&gt; Developer</button>
+  <span class="rules-chip">30 orders · 24 capacity · cost 3/unit · lowest valid bid wins · Seat 1 wins ties · played twice, seats swapped</span>
+</nav>
+<main id="screen"></main>
+<footer>BotArena runs fully offline from these files. No network, no sign-in, no real money — points only.
+Same seed + same two bots always produce the identical duel log; verify it by its hash.</footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
